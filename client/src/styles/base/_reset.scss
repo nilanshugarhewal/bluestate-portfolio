@@ -1,0 +1,14 @@
+@use "../abstract/variables" as var;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var.$bg-1;
+    color: var.$fg-1;
+    font-family: "Inter", sans-serif;
+}
+
